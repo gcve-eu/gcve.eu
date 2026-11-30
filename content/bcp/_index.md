@@ -48,6 +48,7 @@ Adhering to GCVE BCPs is not mandatory, but strongly recommended to ensure the s
 | [GCVE BCP-05-X-02](/bcp/extension/gcve-bcp-05-x-02) [PDF](/files/bcp/gcve-bcp-05-x-02.pdf) | Patch-to-Vulnerability Generation Provenance | [GCVE BCP-05](/bcp/gcve-bcp-05/)| This extension records provenance and analyst-review information produced when a software patch is transformed into vulnerability metadata. It makes the source patch, generator, model, assumptions, rationales, and draft status available to downstream GCVE consumers without adding a tool-specific extension directly to the containing CVE container. |
 | [GCVE BCP-05-X-03](/bcp/extension/gcve-bcp-05-x-03/) [PDF](/files/bcp/gcve-bcp-05-x-03.pdf) | Vulnerability Handling and Disclosure Timeline | [GCVE BCP-05](/bcp/gcve-bcp-05/)| This extension represents the handling, coordination, remediation, disclosure, and regulatory notification timeline associated with a vulnerability advisory.|
 | [GCVE BCP-05-X-04](/bcp/extension/gcve-bcp-05-x-04/) | Security Vulnerability and Advisory Timeline | [GCVE BCP-05](/bcp/gcve-bcp-05/) | Draft extension for aggregated vulnerability and advisory timelines, source provenance, and evidence-based duration metrics. |
+| [GCVE BCP-05-X-05](/bcp/extension/gcve-bcp-05-x-05/) | Vulnerability Handling and Advisory Publication State  | [GCVE BCP-05](/bcp/gcve-bcp-05) | This extension defines how a GCVE Numbering Authority (GNA) can describe the current operational and publication state of its own vulnerability advisory. | 
 
 ## Contributing
 
