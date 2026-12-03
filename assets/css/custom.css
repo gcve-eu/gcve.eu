@@ -959,12 +959,6 @@ body:has(.gcve-menu[open]) {
   display: block;
 }
 
-@media (min-width: 769px) {
-  .gcve-home-hero .gcve-hero-panel {
-    transform: translateX(clamp(1.25rem, 4vw, 3rem));
-  }
-}
-
 .gcve-stat-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1017,6 +1011,31 @@ body:has(.gcve-menu[open]) {
   color: var(--gcve-muted);
   font-size: clamp(0.9rem, 1.05vw, 1rem);
   line-height: 1.45;
+}
+
+.gcve-home-hero .gcve-hero-panel {
+  max-width: 28rem;
+  justify-self: start;
+  padding: clamp(0.875rem, 3cqi, 1.5rem);
+}
+
+.gcve-home-hero .gcve-stat-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: 0.75rem;
+}
+
+.gcve-home-hero .gcve-stat {
+  min-height: 0;
+  padding: clamp(0.75rem, 2cqi, 1rem);
+}
+
+.gcve-home-hero .gcve-hero-logo-dark,
+.dark .gcve-home-hero .gcve-hero-logo-light {
+  display: none;
+}
+
+.dark .gcve-home-hero .gcve-hero-logo-dark {
+  display: block;
 }
 
 .gcve-section-intro {
@@ -1197,9 +1216,15 @@ body:has(.gcve-menu[open]) {
     justify-self: stretch;
     width: 100%;
   }
+}
+
+@container gcve-hero (min-width: 50rem) {
+  .gcve-home-hero .gcve-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(24rem, 0.8fr);
+  }
 
   .gcve-home-hero .gcve-hero-panel {
-    transform: none;
+    justify-self: end;
   }
 }
 
