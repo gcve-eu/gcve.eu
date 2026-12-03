@@ -39,38 +39,67 @@ taxonomies:
 
 menu:
   main:
+    - name: Home
+      pageRef: /
+      weight: -1
+      params:
+        group: Explore GCVE
+        drawerOnly: true
     - identifier: about 
       name: About
       pageRef: /about
       weight: 1
+      params:
+        group: Explore GCVE
     - name: Who
       pageRef: /who
       weight: 2
+      params:
+        group: Explore GCVE
+        drawerLabel: Who is behind GCVE?
     - name: FAQ 
       pageRef: /faq
       weight: 3
+      params:
+        group: Documentation
     - name: GNA
       pageRef: /gna
       weight: 4
+      params:
+        group: Tools and data
+        drawerLabel: GNA Directory
     - name: BCP
       pageRef: /bcp
       weight: 5
+      params:
+        group: Documentation
+        drawerLabel: Best Current Practices
     - name: Contact
       pageRef: /contact
       weight: 6
+      params:
+        group: Community
     - name: News
       pageRef: /news
       weight: 7
+      params:
+        group: Explore GCVE
     - name: Software
       pageRef: /software
       weight: 8
+      params:
+        group: Tools and data
     - name: Open Data
       pageRef: /opendata
       weight: 9
+      params:
+        group: Tools and data
     - name: db.gcve.eu
       url: "https://db.gcve.eu/"
       params:
         icon: database
+        group: Tools and data
+        drawerLabel: GCVE Database
       weight: 7
     - name: Search
       weight: 7
@@ -81,21 +110,55 @@ menu:
       url: "https://social.circl.lu/@gcve"
       params:
         icon: mastodon
+        group: Community
     - name: GitHub
       weight: 8
       url: "https://github.com/gcve-eu/"
       params:
         icon: github
+        group: Community
     - name: LinkedIn
       weight: 9
       url: "https://www.linkedin.com/company/107254810"
       params:
         icon: linkedin
+        group: Community
     - name: Discourse
       weight: 10
       url: "https://discourse.ossbase.org/c/gcve/14"
       params:
-        icon: chat 
+        icon: chat
+        group: Community
+    - name: Publishing guidance
+      pageRef: /publishing-vulnerability-information
+      weight: 11
+      params:
+        group: Documentation
+        drawerOnly: true
+    - name: BCP development process
+      pageRef: /process
+      weight: 12
+      params:
+        group: Documentation
+        drawerOnly: true
+    - name: Glossary
+      pageRef: /glossary
+      weight: 13
+      params:
+        group: Documentation
+        drawerOnly: true
+    - name: Citation
+      pageRef: /citation
+      weight: 14
+      params:
+        group: Explore GCVE
+        drawerOnly: true
+    - name: Logos
+      pageRef: /logo
+      weight: 15
+      params:
+        group: Explore GCVE
+        drawerOnly: true
 
 
 params:

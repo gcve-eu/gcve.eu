@@ -35,7 +35,8 @@
           localStorage.setItem("color-theme", "dark");
         }
       }
-      el.dataset.theme = document.documentElement.classList.contains("dark") ? "dark" : "light";
+      const theme = document.documentElement.classList.contains("dark") ? "dark" : "light";
+      themeToggleButtons.forEach(button => button.dataset.theme = theme);
     });
   });
 

@@ -1,0 +1,61 @@
+{{- $page := . -}}
+{{- $menu := .Site.Menus.main -}}
+<dialog id="gcve-menu" class="gcve-menu print:hx-hidden" aria-labelledby="gcve-menu-title">
+  <div class="gcve-menu-panel">
+    <header class="gcve-menu-header">
+      <h2 id="gcve-menu-title">Site menu</h2>
+      <form method="dialog">
+        <button type="submit" class="gcve-menu-close" autofocus>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+          <span class="hx-sr-only">Close menu</span>
+        </button>
+      </form>
+    </header>
+    {{- range where $menu "Params.type" "search" }}
+      <div class="gcve-menu-search">{{ partial "search.html" (dict "params" .Params) }}</div>
+    {{- end }}
+    <div class="gcve-menu-scroll">
+      {{- if and (ne .Params.toc false) (ne .Section "gna") }}
+        {{- $toc := .TableOfContents }}
+        {{- if in (string $toc) "<a " }}
+          <details class="gcve-menu-toc">
+            <summary>{{ (T "onThisPage") | default "On this page" }}</summary>
+            {{ $toc }}
+          </details>
+        {{- end }}
+      {{- end }}
+      <nav class="gcve-menu-navigation" aria-label="Site">
+        {{- range slice "Explore GCVE" "Documentation" "Tools and data" "Community" }}
+          <div class="gcve-menu-group">
+            <h3>{{ . }}</h3>
+            <ul>
+              {{- range where $menu "Params.group" . }}
+                {{- $current := and .Page (eq .Page.RelPermalink $page.RelPermalink) -}}
+                {{- $ancestor := and .Page .Page.IsSection (.Page.IsAncestor $page) -}}
+                {{- $external := strings.HasPrefix .URL "http" -}}
+                <li>
+                  <a href="{{ .URL }}"
+                    {{- if $current }} aria-current="page"{{ else if $ancestor }} aria-current="true"{{ end }}
+                    {{- if $external }} target="_blank" rel="{{ cond (eq .Params.icon "mastodon") "noreferrer me" "noreferrer" }}"{{ end }}>
+                    {{- with .Params.icon }}
+                      {{ partial "utils/icon.html" (dict "name" . "attributes" `height="17" aria-hidden="true"`) }}
+                    {{- end }}
+                    <span>{{ or .Params.drawerLabel (T .Identifier) .Name }}</span>
+                  </a>
+                </li>
+              {{- end }}
+            </ul>
+          </div>
+        {{- end }}
+      </nav>
+    </div>
+    {{- if or hugo.IsMultilingual (ne site.Params.theme.displayToggle false) }}
+      <div class="gcve-menu-footer">
+        {{- if hugo.IsMultilingual }}{{ partial "language-switch.html" (dict "context" .) }}{{ end }}
+        {{- if ne site.Params.theme.displayToggle false }}{{ partial "theme-toggle.html" }}{{ end }}
+      </div>
+    {{- end }}
+  </div>
+</dialog>
