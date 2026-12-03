@@ -1,13 +1,13 @@
 {{ define "main" }}
   <div class="hx-mx-auto hx-flex {{ partial `utils/page-width` . }}">
-    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" true) }}
+    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true) }}
     {{ partial "toc.html" . }}
     <article class="hx-w-full hx-break-words hx-flex hx-min-h-[calc(100vh-var(--navbar-height))] hx-min-w-0 hx-justify-center hx-pb-8 hx-pr-[calc(env(safe-area-inset-right)-1.5rem)]">
-      <main class="hx-w-full hx-min-w-0 hx-max-w-6xl hx-px-6 hx-pt-4 md:hx-px-12">
+      <main class="gcve-news-main hx-w-full hx-min-w-0">
         {{ partial "breadcrumb.html" . }}
-        {{ if .Title }}<h1 class="hx-mt-2 hx-text-4xl hx-font-bold hx-tracking-tight hx-text-slate-900 dark:hx-text-slate-100">{{ .Title }}</h1>{{ end }}
-        <div class="hx-mt-4 hx-mb-2 hx-text-gray-500 hx-text-sm hx-flex hx-items-center hx-flex-wrap hx-gap-y-2">
-          {{- with $date := .Date }}<span class="hx-mr-1">{{ partial "utils/format-date" $date }}</span>{{ end -}}
+        {{ if .Title }}<h1 class="gcve-page-title">{{ .Title }}</h1>{{ end }}
+        <div class="gcve-news-meta hx-mt-4 hx-mb-2 hx-flex hx-items-center hx-flex-wrap hx-gap-y-2">
+          {{- with $date := .Date }}<time class="hx-mr-1" datetime="{{ .Format "2006-01-02" }}">{{ partial "utils/format-date" $date }}</time>{{ end -}}
           {{- $lazyLoading := site.Params.enableImageLazyLoading | default true -}}
           {{ if and .Date .Params.authors }}<span class="hx-mx-1">·</span>{{ end -}}
           {{- with $.Params.authors -}}
@@ -37,12 +37,12 @@
         </div>
         {{- if site.Params.news.list.displayTags -}}
           {{ with .Params.tags }}
-            <p class="hx-opacity-50 hx-text-sm hx-mb-4 hx-leading-7">
+            <p class="gcve-news-meta hx-mb-4">
               {{ partial "utils/icon.html" (dict "name" "tag" "attributes" `height=1em class="hx-inline-block ltr:hx-ml-1 rtl:hx-mr-1 hx-align-[-2.5px]"`) }}&nbsp;{{- range . }}<a class="hx-inline-block hx-mr-2" href="/tags/{{ lower . }}">#{{ . }}</a>{{ end -}}
             </p>
           {{ end -}}
         {{- end -}}
-        <div class="content">
+        <div class="content gcve-reading">
           {{ .Content }}
         </div>
         {{ partial "components/last-updated.html" . }}

@@ -21,11 +21,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
 (function () {
   const searchDataURL = '{{ $searchData.RelPermalink }}';
+  let indexReady;
 
   const inputElements = document.querySelectorAll('.search-input');
   for (const el of inputElements) {
     el.addEventListener('focus', init);
-    el.addEventListener('keyup', search);
+    el.addEventListener('input', search);
     el.addEventListener('keydown', handleKeyDown);
     el.addEventListener('input', handleInputChange);
   }
@@ -45,15 +46,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Get the search wrapper, input, and results elements.
   function getActiveSearchElement() {
-    const inputs = Array.from(document.querySelectorAll('.search-wrapper')).filter(el => el.clientHeight > 0);
-    if (inputs.length === 1) {
+    const dialog = document.querySelector('dialog:modal');
+    const scope = dialog || document;
+    const wrapper = Array.from(scope.querySelectorAll('.search-wrapper')).find(el => el.clientHeight > 0);
+    if (wrapper) {
       return {
-        wrapper: inputs[0],
-        inputElement: inputs[0].querySelector('.search-input'),
-        resultsElement: inputs[0].querySelector('.search-results')
+        wrapper,
+        inputElement: wrapper.querySelector('.search-input'),
+        resultsElement: wrapper.querySelector('.search-results')
       };
     }
-    return undefined;
+    return {};
   }
 
   const INPUTS = ['input', 'select', 'button', 'textarea']
@@ -148,7 +151,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Handle keyboard events.
   function handleKeyDown(e) {
-    const { inputElement } = getActiveSearchElement();
+    const { inputElement, resultsElement } = getActiveSearchElement();
     if (!inputElement) return;
 
     const resultsLength = getResultsLength();
@@ -170,6 +173,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
         finishSearch();
       case 'Escape':
+        if (resultsElement.classList.contains('hx-hidden')) break;
         e.preventDefault();
         hideSearchResults();
         // Clear the input when pressing escape
@@ -184,9 +188,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // Initializes the search.
   function init(e) {
     e.target.removeEventListener('focus', init);
-    if (!(window.pageIndex && window.sectionIndex)) {
-      preloadIndex();
-    }
+    indexReady ??= preloadIndex();
   }
 
   /**
@@ -293,14 +295,16 @@ document.addEventListener("DOMContentLoaded", function () {
    * Performs a search based on the provided query and displays the results.
    * @param {Event} e - The event object.
    */
-  function search(e) {
+  async function search(e) {
     const query = e.target.value;
-    if (!e.target.value) {
+    if (!query) {
       hideSearchResults();
       return;
     }
 
-    const { resultsElement } = getActiveSearchElement();
+    await indexReady;
+    const { inputElement, resultsElement } = getActiveSearchElement();
+    if (e.target !== inputElement || inputElement.value !== query) return;
     while (resultsElement.firstChild) {
       resultsElement.removeChild(resultsElement.firstChild);
     }

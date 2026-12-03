@@ -7,7 +7,7 @@
         {{ if and .Title (not .Params.hideTitle) }}
           <h1 class="gcve-page-title">{{ .Title }}</h1>
         {{ end }}
-        <div class="content gcve-page-content">
+        <div class="content gcve-page-content gcve-reading">
           {{ .Content }}
         </div>
         {{ partial "components/comments.html" . }}

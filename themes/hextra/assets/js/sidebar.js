@@ -18,7 +18,9 @@ function enableCollapsibles() {
 
 function scrollToActiveItem() {
   const sidebarScrollbar = document.querySelector("aside.sidebar-container > .hextra-scrollbar");
-  const activeItems = document.querySelectorAll(".sidebar-active-item");
+  if (!sidebarScrollbar) return;
+
+  const activeItems = sidebarScrollbar.querySelectorAll(".sidebar-active-item");
   const visibleActiveItem = Array.from(activeItems).find(function (activeItem) {
     return activeItem.getBoundingClientRect().height > 0;
   });
