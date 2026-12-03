@@ -14,7 +14,7 @@ gna_id: 105
 | Short name | OPC |
 | Full name | OPC Foundation |
 | Inserted at | 2026-01-31T07:42:49Z |
-| Updated at | 2026-11-04T13:32:06Z |
+| Updated at | 2026-12-03T16:35:26Z |
 
 ## Details
 

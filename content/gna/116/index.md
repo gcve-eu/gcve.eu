@@ -14,7 +14,7 @@ gna_id: 116
 | Short name | FLAT |
 | Full name | Fluid Attacks |
 | Inserted at | 2026-03-16T15:00:07Z |
-| Updated at | 2026-11-04T13:32:06Z |
+| Updated at | 2026-12-03T16:35:26Z |
 
 ## Details
 

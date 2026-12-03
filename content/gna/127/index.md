@@ -14,7 +14,7 @@ gna_id: 127
 | Short name | HackRTU |
 | Full name | HackRTU |
 | Inserted at | 2026-09-01T08:57:33Z |
-| Updated at | 2026-11-04T13:32:06Z |
+| Updated at | 2026-12-03T16:35:26Z |
 
 ## Details
 

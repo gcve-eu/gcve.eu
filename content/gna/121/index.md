@@ -14,7 +14,7 @@ gna_id: 121
 | Short name | Passbolt |
 | Full name | Passbolt SA |
 | Inserted at | 2026-06-15T09:20:56Z |
-| Updated at | 2026-11-04T13:32:06Z |
+| Updated at | 2026-12-03T16:35:26Z |
 
 ## Details
 

@@ -13,16 +13,16 @@ gna_id: 115
 | ID | 115 |
 | Short name | Adrian Dacka |
 | Full name | Adrian "syrex1013" Dacka |
-| Inserted at | 2026-02-16T07:57:56Z |
-| Updated at | 2026-11-04T13:32:06Z |
+| Inserted at | 2026-11-11T17:05:29Z |
+| Updated at | 2026-12-03T16:35:26Z |
 
 ## Details
 
 | Field | Value |
 |---|---|
 | cpe_vendor_name | syrex1013 |
-| gcve_allocation | [https://32b0a928.cve-disclosure-site.pages.dev/api/gcve/allocation](https://32b0a928.cve-disclosure-site.pages.dev/api/gcve/allocation) |
-| gcve_api | [https://32b0a928.cve-disclosure-site.pages.dev/api/gcve/api](https://32b0a928.cve-disclosure-site.pages.dev/api/gcve/api) |
-| gcve_dump: | [https://32b0a928.cve-disclosure-site.pages.dev/api/gcve/dump](https://32b0a928.cve-disclosure-site.pages.dev/api/gcve/dump) |
-| gcve_pull_api | [https://32b0a928.cve-disclosure-site.pages.dev/api/gcve/pull-api](https://32b0a928.cve-disclosure-site.pages.dev/api/gcve/pull-api) |
-| gcve_url | [https://32b0a928.cve-disclosure-site.pages.dev](https://32b0a928.cve-disclosure-site.pages.dev) |
+| gcve_allocation | [https://gna115.pages.dev/api/gcve/allocation](https://gna115.pages.dev/api/gcve/allocation) |
+| gcve_api | [https://gna115.pages.dev/api/gcve/api](https://gna115.pages.dev/api/gcve/api) |
+| gcve_dump | [https://gna115.pages.dev/dumps/gna-115.ndjson](https://gna115.pages.dev/dumps/gna-115.ndjson) |
+| gcve_pull_api | [https://gna115.pages.dev](https://gna115.pages.dev) |
+| gcve_url | [https://gna115.pages.dev](https://gna115.pages.dev) |

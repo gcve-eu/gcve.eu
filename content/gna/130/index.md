@@ -14,7 +14,7 @@ gna_id: 130
 | Short name | autovuln.ai |
 | Full name | autovuln.ai |
 | Inserted at | 2026-11-04T13:32:06Z |
-| Updated at | 2026-11-04T13:32:06Z |
+| Updated at | 2026-12-03T16:35:26Z |
 
 ## Details
 

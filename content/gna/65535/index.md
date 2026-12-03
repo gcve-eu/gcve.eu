@@ -14,7 +14,7 @@ gna_id: 65535
 | Short name | TEST-GNA-GCVE |
 | Full name | GNA id used for testing only |
 | Inserted at | 2026-01-31T07:42:49Z |
-| Updated at | 2026-11-04T13:32:06Z |
+| Updated at | 2026-12-03T16:35:26Z |
 
 ## Details
 

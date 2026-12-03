@@ -14,7 +14,7 @@ gna_id: 125
 | Short name | Postiz |
 | Full name | Postiz |
 | Inserted at | 2026-08-11T06:56:05Z |
-| Updated at | 2026-11-04T13:32:06Z |
+| Updated at | 2026-12-03T16:35:26Z |
 
 ## Details
 

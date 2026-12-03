@@ -14,7 +14,7 @@ gna_id: 69
 | Short name | CESNET-CERTS |
 | Full name | CSIRT of Czech NREN |
 | Inserted at | 2026-08-11T15:14:47Z |
-| Updated at | 2026-11-04T13:32:06Z |
+| Updated at | 2026-12-03T16:35:26Z |
 
 ## Details
 
