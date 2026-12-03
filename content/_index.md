@@ -15,7 +15,8 @@ toc: false
       </div>
     </div>
     <div class="gcve-hero-panel" aria-label="GCVE at a glance">
-      <img src="/logos/gcve.png" alt="GCVE logo" />
+      <img class="gcve-hero-logo-light" src="/logos/gcve.png" width="1680" height="474" alt="GCVE logo" />
+      <img class="gcve-hero-logo-dark" src="/gcve-logos/GCVE/PNG/GCVE-color-white.png" width="1680" height="474" alt="GCVE logo" />
       <div class="gcve-stat-grid">
         <a class="gcve-stat" href="/gna/" aria-label="Open the official GNA directory"><strong>GNA</strong><span>Independent numbering authorities</span></a>
         <a class="gcve-stat" href="/bcp/" aria-label="Open GCVE Best Current Practices"><strong>BCP</strong><span>Open best current practices</span></a>
