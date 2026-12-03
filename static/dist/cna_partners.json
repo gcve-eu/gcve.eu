@@ -2353,7 +2353,7 @@
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.asus.com/content/asus-product-security-advisory/"
+          "url": "https://www.asus.com/security-advisory/#vdp"
         }
       ],
       "security_advisories": {
@@ -3871,7 +3871,7 @@
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.blackberry.com/us/en/services/blackberry-product-security-incident-response/report-an-issue/blackberry-coordinated-vulnerability-disclosure-policy"
+          "url": "https://www.blackberry.com/en/secure-communications/blackberry-coordinated-vulnerability-disclosure-policy"
         }
       ],
       "security_advisories": {
@@ -3965,6 +3965,66 @@
       ],
       "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
       "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/BombadilSystems"
+    }
+  },
+  {
+    "partner": "Broadcom",
+    "scope": "All Broadcom issues, except those covered by Brocade, VMware, or Symantec.",
+    "program_role": "CNA",
+    "organization_type": "Vendor",
+    "country": "USA",
+    "metadata": {
+      "cna_id": "CNA-2017-0013",
+      "short_name": "ca",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "PSIRT@broadcom.com"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.broadcom.com/support/resources/product-security-center"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://support.broadcom.com/group/ecx/security-advisory"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Vendor"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/ca"
     }
   },
   {
@@ -4092,7 +4152,7 @@
   },
   {
     "partner": "Bull SAS",
-    "scope": "Products and technologies branded by Bull and its subsidiaries, unless covered by the scope of another CNA as well as vulnerabilities in third-party software and hardware discovered by Bull and its subsidiaries that are not in another CNA’s scope.",
+    "scope": "Products and technologies branded by Bull and its subsidiaries, unless covered by the scope of another CNA, as well as vulnerabilities in third-party software and hardware discovered by Bull and its subsidiaries that are not in another CNA’s scope.",
     "program_role": "CNA",
     "organization_type": "Vendor",
     "country": "France",
@@ -4209,70 +4269,6 @@
       ],
       "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
       "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/ByteDance"
-    }
-  },
-  {
-    "partner": "CA Technologies - A Broadcom Company",
-    "scope": "CA Technologies issues only. Note that Broadcom PSIRT handles all CA issues.",
-    "program_role": "CNA",
-    "organization_type": "Vendor",
-    "country": "USA",
-    "metadata": {
-      "cna_id": "CNA-2017-0013",
-      "short_name": "ca",
-      "contact": [
-        {
-          "email": [
-            {
-              "label": "Email",
-              "emailAddr": "PSIRT@broadcom.com"
-            }
-          ],
-          "contact": [],
-          "form": []
-        }
-      ],
-      "disclosure_policy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.broadcom.com/support/resources/product-security-center"
-        }
-      ],
-      "security_advisories": {
-        "alerts": [],
-        "advisories": [
-          {
-            "label": "Broadcom Enterprise Software Advisories",
-            "url": "https://support.broadcom.com/security-advisory/security-advisories-list.html?segment=ES"
-          },
-          {
-            "label": "Broadcom Mainframe Software Advisories",
-            "url": "https://support.broadcom.com/security-advisory/security-advisories-list.html?segment=MF"
-          }
-        ]
-      },
-      "resources": [],
-      "is_root": false,
-      "root": {
-        "shortName": "n/a",
-        "organizationName": "n/a"
-      },
-      "top_level_root": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "roles": [
-        {
-          "helpText": "",
-          "role": "CNA"
-        }
-      ],
-      "organization_types": [
-        "Vendor"
-      ],
-      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
-      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/ca"
     }
   },
   {
@@ -5032,7 +5028,7 @@
   },
   {
     "partner": "CERT@VDE",
-    "scope": "Root Scope: Organizations that are cooperative partners of CERT@VDE. CNA Scope: Products of CERT@VDE cooperative partners and brands listed at https://cert.vde.com/en/cna/ . Also, industrial and infrastructure control systems (and its components) of European Union (EU) based vendors unless covered by the scope of another CNA. Partners and brands include but are not limited to: ADS-TEC Industrial IT, Auma, sipos, Beckhoff, Bender, Bucher Automation, CLAAS, 365FarmNet, Satinfo, Carlo Gavazzi Controls, Codesys, DURAG GROUP, Draeger, Endress+Hauser, Euchner, Festo Didactic, Festo, Frauscher, GEA, HIMA, Harman, Helmholz, Hilscher, K4 DIGITAL, KEB, Krohne, Kuka, Lenze, BHN Services, MB connect line, Miele, Murrelektronik, PHOENIX CONTACT, Etherwan Systems, Innominate, Pepperl+Fuchs, Pilz, SMA, SWARCO, Trumpf, TRUMPF Laser, TRUMPF Werkzeugmaschinen, VARTA Storage, VEGA, WAGO, M&M Software, Weidmueller, Welotec, Wiesemann & Theis, ifm.",
+    "scope": "Root Scope: Organizations that are cooperative partners of CERT@VDE. CNA Scope: Products of CERT@VDE cooperative partners and brands listed at https://certvde.com/en/cna/ . Also, industrial and infrastructure control systems (and its components) of European Union (EU) based vendors unless covered by the scope of another CNA. Partners and brands include but are not limited to: 365FarmNet, ads-tec Industrial IT, AML Anlagentechnik GmbH, Ark Vision Systems, AUMA, Aventus GmbH & CO. KG, AXA Entwicklungs- und Maschinenbau, Baade, Balluff, Beckhoff, BEHN+BATES, Bender, BHN Services, Brückner, Bucher Automation, Carlo Gavazzi Automation, CLAAS, CODESYS, DMG MORI, Drehmo GmbH, DURAG GROUP, E-T-A, Endress+Hauser, Etherwan Systems, Euchner, Feige Filling GmbH, Festo, Festo Didactic, Frauscher, Garant Maschinenhandel GmbH, GEA, Grob, Harman, HAVER & BOECKER, HAVER & BOECKER NIAGARA, Haver Niagara GmbH, Haver Technologies (Tianjin) Ltd., Heidenhain, Helmholz, HERMLE, Hesse GmbH, Hilscher, HIMA, Hydac, iba, Ibau Hamburg Ingenieurgesellschaft Industriebau mbH, ifm, Indu-Sol, Innominate, Innomotics, INSEVIS, Janitza, JUMO, K4 DIGITAL, KEB, KEBA, Kendrion, KROHNE Messtechnik GmbH, Kuka, Lenze, Luetze, M&M Software, Major Europe S.A., Major Wire Industries Ltd., MB connect line, MBS, METTLER TOLEDO, Metz, Miele, Murrelektronik, Newtec Bag Palletizing S.A.S.U., Nexopart GmbH & Co. KG, o6 Automation, ORIGO SOLUTIONS AS, Pepperl+Fuchs, Phoenix Contact, Pilz, Pulsotronic, QUAT²RO, Satinfo, Sauter, SELLA CONTROLS, SIPOS Aktorik GmbH, SMA, Sommer GmbH, SWARCO, The Portland Company S.r.l., Trumpf, TRUMPF Laser, TRUMPF Werkzeugmaschinen, TURCK, VARTA Storage, VEGA, VMT, W.S. Tyler Canada Ltd., WAGO, Weidmueller, Weidmüller GTI Software GmbH, Welotec, Wiesemann & Theis, WIKA, Windmöller & Hölscher, YACOUB, and Yaskawa.",
     "program_role": "Root,CNA",
     "organization_type": "CERT",
     "country": "Germany",
@@ -5047,7 +5043,12 @@
               "emailAddr": "info@cert.vde.com"
             }
           ],
-          "contact": [],
+          "contact": [
+            {
+              "label": "Report a Vulnerability",
+              "url": "https://certvde.com/en/service/report-a-vulnerability/"
+            }
+          ],
           "form": []
         }
       ],
@@ -5055,7 +5056,7 @@
         {
           "label": "Policy",
           "language": "",
-          "url": "https://cert.vde.com/en/more/certvde/disclosure-policy/"
+          "url": "https://certvde.com/en/about-us/disclosure-policy/"
         }
       ],
       "security_advisories": {
@@ -5063,7 +5064,7 @@
         "advisories": [
           {
             "label": "Advisories",
-            "url": "https://cert.vde.com/en-us/advisories"
+            "url": "https://certvde.com/en/advisories/"
           }
         ]
       },
@@ -5092,7 +5093,7 @@
       ],
       "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
       "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/CERTVDE",
-      "scope_html": "<strong>Root Scope:</strong> Organizations that are cooperative partners of CERT@VDE.<br/><strong>CNA Scope:</strong> Products of CERT@VDE cooperative partners and brands listed at <a href='https://cert.vde.com/en/cna/' target='_blank'>https://cert.vde.com/en/cna/</a>. Also, industrial and infrastructure control systems (and its components) of European Union (EU) based vendors unless covered by the scope of another CNA.  Partners and brands include but are not limited to: ADS-TEC Industrial IT, Auma, sipos, Beckhoff, Bender, Bucher Automation, CLAAS, 365FarmNet, Satinfo, Carlo Gavazzi Controls, Codesys, DURAG GROUP, Draeger, Endress+Hauser, Euchner, Festo Didactic, Festo, Frauscher, GEA, HIMA, Harman, Helmholz, Hilscher, K4 DIGITAL, KEB, Krohne, Kuka, Lenze, BHN Services, MB connect line, Miele, Murrelektronik, PHOENIX CONTACT, Etherwan Systems, Innominate, Pepperl+Fuchs, Pilz, SMA, SWARCO, Trumpf, TRUMPF Laser, TRUMPF Werkzeugmaschinen, VARTA Storage, VEGA, WAGO, M&amp;M Software, Weidmueller, Welotec, Wiesemann &amp; Theis, ifm."
+      "scope_html": "<strong>Root Scope:</strong> Organizations that are cooperative partners of CERT@VDE.<br/><strong>CNA Scope:</strong> Products of CERT@VDE cooperative partners and brands listed at <a href='https://certvde.com/en/cna/' target='_blank'>https://certvde.com/en/cna/</a>. Also, industrial and infrastructure control systems (and its components) of European Union (EU) based vendors unless covered by the scope of another CNA.  Partners and brands include but are not limited to: 365FarmNet, ads-tec Industrial IT, AML Anlagentechnik GmbH, Ark Vision Systems, AUMA, Aventus GmbH & CO. KG, AXA Entwicklungs- und Maschinenbau, Baade, Balluff, Beckhoff, BEHN+BATES, Bender, BHN Services, Brückner, Bucher Automation, Carlo Gavazzi Automation, CLAAS, CODESYS, DMG MORI, Drehmo GmbH, DURAG GROUP, E-T-A, Endress+Hauser, Etherwan Systems, Euchner, Feige Filling GmbH, Festo, Festo Didactic, Frauscher, Garant Maschinenhandel GmbH, GEA, Grob, Harman, HAVER & BOECKER, HAVER & BOECKER NIAGARA, Haver Niagara GmbH, Haver Technologies (Tianjin) Ltd., Heidenhain, Helmholz, HERMLE, Hesse GmbH, Hilscher, HIMA, Hydac, iba, Ibau Hamburg Ingenieurgesellschaft Industriebau mbH, ifm, Indu-Sol, Innominate, Innomotics, INSEVIS, Janitza, JUMO, K4 DIGITAL, KEB, KEBA, Kendrion, KROHNE Messtechnik GmbH, Kuka, Lenze, Luetze, M&M Software, Major Europe S.A., Major Wire Industries Ltd., MB connect line, MBS, METTLER TOLEDO, Metz, Miele, Murrelektronik, Newtec Bag Palletizing S.A.S.U., Nexopart GmbH & Co. KG, o6 Automation, ORIGO SOLUTIONS AS, Pepperl+Fuchs, Phoenix Contact, Pilz, Pulsotronic, QUAT²RO, Satinfo, Sauter, SELLA CONTROLS, SIPOS Aktorik GmbH, SMA, Sommer GmbH, SWARCO, The Portland Company S.r.l., Trumpf, TRUMPF Laser, TRUMPF Werkzeugmaschinen, TURCK, VARTA Storage, VEGA, VMT, W.S. Tyler Canada Ltd., WAGO, Weidmueller, Weidmüller GTI Software GmbH, Welotec, Wiesemann & Theis, WIKA, Windmöller & Hölscher, YACOUB, and Yaskawa."
     }
   },
   {
@@ -7318,6 +7319,66 @@
       ],
       "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
       "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/Cytiva"
+    }
+  },
+  {
+    "partner": "CYVIATION Ltd.",
+    "scope": "Vulnerabilities in aviation and avionics products, components, and systems that CYVIATION is researching or coordinating, unless they are otherwise covered by another CNA’s scope.",
+    "program_role": "CNA",
+    "organization_type": "Researcher",
+    "country": "Israel",
+    "metadata": {
+      "cna_id": "CNA-2026-0085",
+      "short_name": "CYVIATION",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "security@cyviation.aero"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://cyviation.aero/security/disclosure-policy/"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://cyviation.aero/security/advisories/"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "icscert",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA) Industrial Control Systems (ICS)"
+      },
+      "top_level_root": {
+        "shortName": "CISA",
+        "organizationName": "Cybersecurity and Infrastructure Security Agency (CISA)"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Researcher"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/CYVIATION"
     }
   },
   {
@@ -14426,6 +14487,68 @@
     }
   },
   {
+    "partner": "iFAX Solutions, Inc.",
+    "scope": "iFAX Solutions’ products and services, open-source projects maintained by iFAX Solutions (including HylaFAX), and vulnerabilities discovered by iFAX Solutions that are not in another CNA’s scope.",
+    "program_role": "CNA",
+    "organization_type": "Vendor, Open Source, Researcher",
+    "country": "USA",
+    "metadata": {
+      "cna_id": "CNA-2026-0086",
+      "short_name": "iFAX",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "security@ifax.com"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.ifax.com/security/"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://www.ifax.com/security/"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Vendor",
+        "Open Source",
+        "Researcher"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/iFAX"
+    }
+  },
+  {
     "partner": "Illumio",
     "scope": "Illumio issues only.",
     "program_role": "CNA",
@@ -14991,7 +15114,12 @@
               "emailAddr": "security-officer@isc.org"
             }
           ],
-          "contact": [],
+          "contact": [
+            {
+              "label": "Contact",
+              "url": "https://www.isc.org"
+            }
+          ],
           "form": []
         }
       ],
@@ -15007,7 +15135,7 @@
         "advisories": [
           {
             "label": "Advisories",
-            "url": "https://kb.isc.org/docs/aa-01020"
+            "url": "https://kb.isc.org/docs/all-bind-advisories"
           }
         ]
       },
@@ -16212,6 +16340,66 @@
       ],
       "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
       "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/Linux"
+    }
+  },
+  {
+    "partner": "Knight Squad Academy",
+    "scope": "Vulnerabilities discovered by, or reported to, Knight Squad Academy that are not in another CNA’s scope.",
+    "program_role": "CNA",
+    "organization_type": "Researcher",
+    "country": "Bangladesh",
+    "metadata": {
+      "cna_id": "CNA-2026-0089",
+      "short_name": "KSAcademy",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "cve@knightsquad.academy"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://knightsquad.academy/cve-policy"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://cve.knightsquad.academy/"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Researcher"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/KSAcademy"
     }
   },
   {
@@ -17605,6 +17793,66 @@
     }
   },
   {
+    "partner": "Marcelo Trylesinski",
+    "scope": "Vulnerabilities in Starlette, python-multipart, Uvicorn, and Mangum.",
+    "program_role": "CNA",
+    "organization_type": "Open Source",
+    "country": "Netherlands",
+    "metadata": {
+      "cna_id": "CNA-2026-0084",
+      "short_name": "Kludex",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "security@marcelotryle.com"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://marcelotryle.com/cna/#disclosure-policy"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://marcelotryle.com/cna/#advisories"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Open Source"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/Kludex"
+    }
+  },
+  {
     "partner": "Maritime Hacking Village",
     "scope": "Vulnerabilities discovered by researchers in collaboration with Maritime Hacking Village that are not in another CNA’s scope.",
     "program_role": "CNA",
@@ -17811,7 +18059,7 @@
         {
           "label": "Policy",
           "language": "English",
-          "url": "https://corp.mediatek.com/vulnerability-disclosure-policy"
+          "url": "https://www.mediatek.com/vulnerability-disclosure-policy"
         }
       ],
       "security_advisories": {
@@ -17819,7 +18067,7 @@
         "advisories": [
           {
             "label": "Advisories",
-            "url": "https://corp.mediatek.com/product-security-bulletin"
+            "url": "https://www.mediatek.com/product-security-bulletin"
           }
         ]
       },
@@ -18769,6 +19017,67 @@
       ],
       "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
       "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/N-able"
+    }
+  },
+  {
+    "partner": "National Cyber Security Centre - United Kingdom",
+    "scope": "NCSC-UK may assign a CVE ID and publish a CVE Record where all of the following apply: the vulnerability affects an industrial control system (ICS) or operational technology (OT) product; the affected product is developed or maintained by a UK-based company; the vulnerability is reported to, identified by, researched by or coordinated by the NCSC-UK; the NCSC-UK has reasonable evidence that a CVE-eligible vulnerability exists; the vulnerability has been, or is expected to be, publicly disclosed; and, no CNA with more appropriate scope is handling the assignment, or the case has been referred or escalated to the NCSC-UK in accordance with CVE Program processes. The NCSC-UK will not assign a CVE ID outside of the above scope. Where another CNA has more appropriate scope, the NCSC-UK will refer the request or coordinate with that CNA.",
+    "program_role": "CNA",
+    "organization_type": "CERT, Researcher",
+    "country": "UK",
+    "metadata": {
+      "cna_id": "CNA-2026-0090",
+      "short_name": "NCSC-UK",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "security@ncsc.gov.uk"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.ncsc.gov.uk/information/cve-assignment-policy"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://www.ncsc.gov.uk/section/keep-up-to-date/reports-advisories"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "CERT",
+        "Researcher"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/NCSC-UK"
     }
   },
   {
@@ -22456,6 +22765,68 @@
     }
   },
   {
+    "partner": "Passbolt SA",
+    "scope": "Vulnerabilities affecting products developed and maintained by Passbolt, including Passbolt open-source and commercial products.",
+    "program_role": "CNA",
+    "organization_type": "Vendor, Open Source",
+    "country": "Luxembourg",
+    "metadata": {
+      "cna_id": "CNA-2026-0092",
+      "gna_id": "121",
+      "short_name": "Passbolt",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "security@passbolt.com"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.passbolt.com/security/disclosure-policy"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://www.passbolt.com/security/advisory"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Vendor",
+        "Open Source"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/Passbolt"
+    }
+  },
+  {
     "partner": "Patchstack",
     "scope": "Vulnerabilities in third-party PHP and JavaScript software discovered by Patchstack and researchers participating in the Patchstack Bug Bounty Program.",
     "program_role": "CNA",
@@ -24010,6 +24381,72 @@
     }
   },
   {
+    "partner": "Pydantic Services Inc.",
+    "scope": "Vulnerabilities in open-source projects maintained by Pydantic, including Pydantic, Pydantic AI, Monty, and httpx2.",
+    "program_role": "CNA",
+    "organization_type": "Vendor, Open Source",
+    "country": "USA",
+    "metadata": {
+      "cna_id": "CNA-2026-0088",
+      "short_name": "Pydantic",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "security@pydantic.dev"
+            }
+          ],
+          "contact": [
+            {
+              "label": "Pydantic security contact page",
+              "url": "https://security.pydantic.dev/"
+            }
+          ],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://security.pydantic.dev/#disclosure-policy"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://security.pydantic.dev/#advisory-location"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Vendor",
+        "Open Source"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/Pydantic"
+    }
+  },
+  {
     "partner": "Python Software Foundation",
     "scope": "Only supported and end-of-life Python versions available at https://python.org/downloads and pip versions available at https://pypi.org/project/pip , Pallets projects available at https://github.com/pallets (such as Flask, Jinja, Click, MarkupSafe, Werkzeug, and ItsDangerous), and excluding distributions of Python, pip, and Pallets projects maintained by third-party redistributors.",
     "program_role": "CNA",
@@ -24164,7 +24601,7 @@
         "advisories": [
           {
             "label": "Advisories",
-            "url": "https://wiki.qt.io/List_of_known_vulnerabilities_in_Qt_products"
+            "url": "https://www.qt.io/security-advisories"
           }
         ]
       },
@@ -27171,7 +27608,7 @@
         {
           "label": "Policy",
           "language": "",
-          "url": "https://sick.com/psirt"
+          "url": " https://www.sick.com/de/de/product-security-incident-response-team-psirt/vulnerability-disclosure-policy/s/psirt-policy"
         }
       ],
       "security_advisories": {
@@ -27179,7 +27616,7 @@
         "advisories": [
           {
             "label": "Advisories",
-            "url": "https://sick.com/psirt#advisories"
+            "url": "https://www.sick.com/de/de/product-security-incident-response-team-psirt/security-advisories/s/psirt-advisories"
           }
         ]
       },
@@ -28881,7 +29318,7 @@
         {
           "label": "Policy",
           "language": "English",
-          "url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html"
+          "url": ""
         }
       ],
       "security_advisories": {
@@ -28889,7 +29326,7 @@
         "advisories": [
           {
             "label": "Advisories",
-            "url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden/cve-list.html"
+            "url": "https://www.bacs.admin.ch/en/cve-records"
           }
         ]
       },
@@ -28975,6 +29412,79 @@
       ],
       "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
       "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/symantec"
+    }
+  },
+  {
+    "partner": "Symfony",
+    "scope": "All software published by the Symfony project in the symfony, twigphp, symfony-cli, symfony-tools, and symfonycorp GitHub organizations, including the corresponding packages distributed through Packagist under the symfony and twig vendor namespaces. This covers all versions, including end-of-life branches. Third-party packages that merely depend on Symfony or Twig, such as community bundles, are out of scope.",
+    "program_role": "CNA",
+    "organization_type": "Vendor, Open Source",
+    "country": "France",
+    "metadata": {
+      "cna_id": "CNA-2026-0087",
+      "short_name": "Symfony",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "security@symfony.com"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://symfony.com/security"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Security Advisories - blog posts",
+            "url": "https://symfony.com/blog/category/security-advisories"
+          },
+          {
+            "label": "Symfony Advisories",
+            "url": "https://github.com/symfony/symfony/security/advisories"
+          },
+          {
+            "label": "Twig Advisories",
+            "url": "https://github.com/twigphp/Twig/security/advisories"
+          },
+          {
+            "label": "symfony-cli Advisories",
+            "url": "https://github.com/symfony-cli/symfony-cli/security/advisories"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "redhat",
+        "organizationName": "Red Hat, Inc."
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Vendor",
+        "Open Source"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/Symfony"
     }
   },
   {
@@ -29293,67 +29803,6 @@
     }
   },
   {
-    "partner": "Tacit",
-    "scope": "Vulnerabilities affecting software products, services, or components referenced in Tacit platform by software publishers.",
-    "program_role": "CNA",
-    "organization_type": "Hosted Service, Vendor",
-    "country": "France",
-    "metadata": {
-      "cna_id": "CNA-2026-0051",
-      "short_name": "Tacit",
-      "contact": [
-        {
-          "email": [
-            {
-              "label": "Email",
-              "emailAddr": "contact@tacit.now"
-            }
-          ],
-          "contact": [],
-          "form": []
-        }
-      ],
-      "disclosure_policy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://tacit.now/vulnerability-disclosure-policy"
-        }
-      ],
-      "security_advisories": {
-        "alerts": [],
-        "advisories": [
-          {
-            "label": "Advisories",
-            "url": ""
-          }
-        ]
-      },
-      "resources": [],
-      "is_root": false,
-      "root": {
-        "shortName": "ENISA",
-        "organizationName": "EU Agency for Cybersecurity (ENISA)"
-      },
-      "top_level_root": {
-        "shortName": "mitre",
-        "organizationName": "MITRE Corporation"
-      },
-      "roles": [
-        {
-          "helpText": "",
-          "role": "CNA"
-        }
-      ],
-      "organization_types": [
-        "Hosted Service",
-        "Vendor"
-      ],
-      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
-      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/Tacit"
-    }
-  },
-  {
     "partner": "Talos",
     "scope": "Third-party products it researches.",
     "program_role": "CNA",
@@ -29541,7 +29990,7 @@
   },
   {
     "partner": "Tcpdump Group",
-    "scope": "Tcpdump and Libpcap only.",
+    "scope": "Tcpdump and libpcap only. Vulnerabilities in other software will be considered on a case-by-case basis only, if the software is closely related to packet capture and analysis, and is not in the scope of another CNA.",
     "program_role": "CNA",
     "organization_type": "Vendor, Open Source",
     "country": "Canada",
@@ -29926,7 +30375,7 @@
         {
           "label": "Policy",
           "language": "",
-          "url": "https://docs.temporal.io/temporal-technologies-inc-security"
+          "url": "https://temporal.io/security"
         }
       ],
       "security_advisories": {
@@ -29934,7 +30383,7 @@
         "advisories": [
           {
             "label": "Advisories",
-            "url": "https://docs.temporal.io/temporal-technologies-inc-security"
+            "url": "https://trust.temporal.io/"
           }
         ]
       },
@@ -33571,6 +34020,67 @@
     }
   },
   {
+    "partner": "XWiki SAS",
+    "scope": "All products developed by XWiki SAS, which includes (but not only) XWiki Standard (XWiki Core and bundled contrib extensions), XWiki contrib extensions, XWiki paying apps, and CryptPad product; as well as vulnerabilities in third-party software discovered by XWiki SAS that are not in another CNA’s scope.",
+    "program_role": "CNA",
+    "organization_type": "Vendor, Open Source",
+    "country": "France",
+    "metadata": {
+      "cna_id": "CNA-2026-0092",
+      "short_name": "XWiki",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "cve@xwiki.com"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://dev.xwiki.org/xwiki/bin/view/Community/SecurityPolicy/"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://www.xwiki.org/xwiki/bin/view/SecurityAdvisoryApplication/"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "ENISA",
+        "organizationName": "EU Agency for Cybersecurity (ENISA)"
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Vendor",
+        "Open Source"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/XWiki"
+    }
+  },
+  {
     "partner": "Xylem",
     "scope": "Xylem products and technologies only.",
     "program_role": "CNA",
@@ -33688,6 +34198,67 @@
       ],
       "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
       "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/yandex"
+    }
+  },
+  {
+    "partner": "Yealink Network Technology Co., Ltd.",
+    "scope": "Yealink products only excluding End-of-Life products as listed at https://www.yealink.com/en .",
+    "program_role": "CNA",
+    "organization_type": "Vendor",
+    "country": "China",
+    "metadata": {
+      "cna_id": "CNA-2026-0091",
+      "short_name": "Yealink",
+      "contact": [
+        {
+          "email": [
+            {
+              "label": "Email",
+              "emailAddr": "security@yealink.com"
+            }
+          ],
+          "contact": [],
+          "form": []
+        }
+      ],
+      "disclosure_policy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.yealink.com/en/trust-center/security-advisories"
+        }
+      ],
+      "security_advisories": {
+        "alerts": [],
+        "advisories": [
+          {
+            "label": "Advisories",
+            "url": "https://www.yealink.com/en/trust-center/security-bulletins"
+          }
+        ]
+      },
+      "resources": [],
+      "is_root": false,
+      "root": {
+        "shortName": "n/a",
+        "organizationName": "n/a"
+      },
+      "top_level_root": {
+        "shortName": "mitre",
+        "organizationName": "MITRE Corporation"
+      },
+      "roles": [
+        {
+          "helpText": "",
+          "role": "CNA"
+        }
+      ],
+      "organization_types": [
+        "Vendor"
+      ],
+      "source_page": "https://www.cve.org/PartnerInformation/ListofPartners",
+      "partner_page": "https://www.cve.org/PartnerInformation/ListofPartners/partner/Yealink",
+      "scope_html": "Yealink products only excluding End-of-Life products as listed at <a href='https://www.yealink.com/en' target='_blank'>https://www.yealink.com/en</a>."
     }
   },
   {
