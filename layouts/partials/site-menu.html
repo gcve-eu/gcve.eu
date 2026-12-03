@@ -14,14 +14,17 @@
       </form>
     </header>
     {{- range where $menu "Params.type" "search" }}
-      <div class="gcve-menu-search">{{ partial "search.html" (dict "params" .Params) }}</div>
+      <div class="gcve-menu-search">{{ partial "search.html" (dict "showIcon" true) }}</div>
     {{- end }}
     <div class="gcve-menu-scroll">
       {{- if and (ne .Params.toc false) (ne .Section "gna") }}
         {{- $toc := .TableOfContents }}
         {{- if in (string $toc) "<a " }}
           <details class="gcve-menu-toc">
-            <summary>{{ (T "onThisPage") | default "On this page" }}</summary>
+            <summary>
+              <span>{{ (T "onThisPage") | default "On this page" }}</span>
+              {{ partial "utils/icon.html" (dict "name" "chevron-down" "attributes" `height="16"`) }}
+            </summary>
             {{ $toc }}
           </details>
         {{- end }}
