@@ -14,7 +14,7 @@ gna_id: 126
 | Short name | cvdportal |
 | Full name | CVD Portal |
 | Inserted at | 2026-08-19T11:26:23Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

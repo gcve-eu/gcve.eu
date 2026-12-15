@@ -14,7 +14,7 @@ gna_id: 120
 | Short name | eef |
 | Full name | Erlang Ecosystem Foundation |
 | Inserted at | 2026-05-22T14:07:41Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

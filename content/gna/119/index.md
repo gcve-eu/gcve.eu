@@ -14,7 +14,7 @@ gna_id: 119
 | Short name | olearysec |
 | Full name | olearysec.com Security Research |
 | Inserted at | 2026-05-22T11:42:14Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

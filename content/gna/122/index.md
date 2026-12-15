@@ -14,7 +14,7 @@ gna_id: 122
 | Short name | OneSpan |
 | Full name | OneSpan Inc. |
 | Inserted at | 2026-06-15T14:02:44Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

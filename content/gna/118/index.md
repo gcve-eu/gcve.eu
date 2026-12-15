@@ -14,7 +14,7 @@ gna_id: 118
 | Short name | Nozomi Networks |
 | Full name | Nozomi Networks, Inc. |
 | Inserted at | 2026-05-07T13:30:52Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

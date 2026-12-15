@@ -14,7 +14,7 @@ gna_id: 124
 | Short name | SUSE |
 | Full name | SUSE Software Solutions Germany GmbH |
 | Inserted at | 2026-08-10T09:47:15Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

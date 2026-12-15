@@ -14,7 +14,7 @@ gna_id: 2015
 | Short name | Cédric Bonhomme |
 | Full name | Cédric Bonhomme |
 | Inserted at | 2026-12-03T16:34:07Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

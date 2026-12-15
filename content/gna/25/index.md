@@ -14,7 +14,7 @@ gna_id: 25
 | Short name | exim |
 | Full name | Exim Project |
 | Inserted at | 2026-06-22T19:48:16Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

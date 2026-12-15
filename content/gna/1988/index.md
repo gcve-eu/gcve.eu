@@ -14,7 +14,7 @@ gna_id: 1988
 | Short name | VULNARCHIVE |
 | Full name | Vulnerability Disclosure Archive |
 | Inserted at | 2026-09-04T06:53:49Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

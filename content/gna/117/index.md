@@ -14,7 +14,7 @@ gna_id: 117
 | Short name | Moksha |
 | Full name | Moksha |
 | Inserted at | 2026-04-28T12:14:19Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

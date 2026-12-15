@@ -14,7 +14,7 @@ gna_id: 129
 | Short name | Edgewatch |
 | Full name | Occentus Network SL |
 | Inserted at | 2026-09-15T14:57:44Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

@@ -14,7 +14,7 @@ gna_id: 0
 | Short name | CVE |
 | Full name | CVE Program |
 | Inserted at | 2026-01-31T07:42:49Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 

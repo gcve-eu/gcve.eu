@@ -14,7 +14,7 @@ gna_id: 65534
 | Short name | GCVE-Synthetic-Exercise-World |
 | Full name | GNA Dedicated to Synthetic Exercise World |
 | Inserted at | 2026-12-15T20:18:28Z |
-| Updated at | 2026-12-15T20:18:28Z |
+| Updated at | 2026-12-15T21:14:28Z |
 
 ## Details
 
