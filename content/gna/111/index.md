@@ -14,7 +14,7 @@ gna_id: 111
 | Short name | MOGWAILABS |
 | Full name | MOGWAI LABS GmbH |
 | Inserted at | 2026-01-31T07:42:49Z |
-| Updated at | 2026-12-03T16:35:26Z |
+| Updated at | 2026-12-15T20:18:28Z |
 
 ## Details
 

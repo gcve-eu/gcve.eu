@@ -14,7 +14,7 @@ gna_id: 115
 | Short name | Adrian Dacka |
 | Full name | Adrian "syrex1013" Dacka |
 | Inserted at | 2026-11-11T17:05:29Z |
-| Updated at | 2026-12-03T16:35:26Z |
+| Updated at | 2026-12-15T20:18:28Z |
 
 ## Details
 
